@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:padding="16dp"
+    android:background="@drawable/space_background"> <!-- FONDO GALÁCTICO -->
+
+    <!-- TÍTULO -->
+    <TextView
+        android:id="@+id/text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="SISTEMA SOLAR"
+        android:textColor="#FFFFFF"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:layout_marginTop="32dp"
+        android:layout_marginBottom="16dp"
+        android:gravity="center"
+        android:textAllCaps="true" />
+
+    <!-- BOTÓN INICIO -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btn_inicio"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Inicio"
+        android:textColor="#FFFFFF"
+        android:textAllCaps="false"
+        android:textSize="18sp"
+        app:cornerRadius="16dp"
+        android:layout_marginBottom="16dp"
+        app:icon="@android:drawable/ic_menu_compass"
+        app:iconTint="#FFFFFF"
+        app:iconPadding="8dp"
+        android:backgroundTint="#E91E63" />
+
+    <!-- IMAGEN SISTEMA SOLAR -->
+    <ImageView
+        android:id="@+id/imageView"
+        android:layout_width="match_parent"
+        android:layout_height="300dp"
+        android:layout_marginBottom="16dp"
+        android:scaleType="centerCrop"
+        android:src="@drawable/ss"
+        android:background="@drawable/image_shadow"
+        android:contentDescription="@string/sistema_solar_desc" />
+
+    <!-- BOTÓN PROYECTOS -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btn_proyectos"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Proyectos"
+        android:textColor="#FFFFFF"
+        android:textAllCaps="false"
+        android:textSize="18sp"
+        app:cornerRadius="16dp"
+        app:icon="@android:drawable/ic_menu_agenda"
+        app:iconTint="#FFFFFF"
+        app:iconPadding="8dp"
+        android:backgroundTint="#673AB7" />
+
+</LinearLayout>

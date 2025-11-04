@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">My Application</string>
+    <string name="sistema_solar_desc">Imagen artística del sistema solar</string>
+    <string name="universo">Imagen del universo</string>
+</resources>
