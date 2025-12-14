@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/space_background">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Elige el tipo de Quiz"
+        android:textSize="24sp"
+        android:textStyle="bold"
+        android:textColor="@android:color/white"
+        android:layout_marginBottom="40dp" />
+
+    <!-- BOTÓN PLANETAS -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnQuizPlanetas"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="Quiz de Planetas"
+        android:textColor="@android:color/white"
+        android:gravity="center"
+        app:backgroundTint="@color/colorQuizPlanetas"
+        app:cornerRadius="18dp"
+        app:icon="@drawable/ic_quiz_planetas"
+        app:iconTint="@android:color/white"
+        app:iconGravity="textStart"
+        app:iconPadding="12dp"
+        android:layout_marginBottom="16dp" />
+
+    <!-- BOTÓN AUTORES -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnQuizAutores"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="Quiz de Autores"
+        android:textColor="@android:color/white"
+        android:gravity="center"
+        app:backgroundTint="@color/colorQuizAutores"
+        app:cornerRadius="18dp"
+        app:icon="@drawable/ic_quiz_autores"
+        app:iconTint="@android:color/white"
+        app:iconGravity="textStart"
+        app:iconPadding="12dp"
+        android:layout_marginBottom="16dp" />
+
+    <!-- BOTÓN MIXTO -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnQuizMixto"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:text="Quiz Mixto"
+        android:textColor="@android:color/white"
+        android:gravity="center"
+        app:backgroundTint="@color/colorQuizMixto"
+        app:cornerRadius="18dp"
+        app:icon="@drawable/ic_quiz_mixto"
+        app:iconTint="@android:color/white"
+        app:iconGravity="textStart"
+        app:iconPadding="12dp" />
+
+</LinearLayout>
