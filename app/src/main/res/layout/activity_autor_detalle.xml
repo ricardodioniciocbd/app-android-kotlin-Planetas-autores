@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/estrellas_fondo"
+    android:padding="16dp">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_horizontal">
+
+        <!-- MARGEN SUPERIOR PARA NO PEGARSE AL BORDE -->
+        <View
+            android:layout_width="match_parent"
+            android:layout_height="40dp" />
+
+        <!-- NOMBRE DEL AUTOR -->
+        <TextView
+            android:id="@+id/tv_autor_nombre"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Nombre del Autor"
+            android:textColor="@android:color/white"
+            android:textStyle="bold"
+            android:textSize="26sp"
+            android:layout_marginBottom="12dp" />
+
+        <!-- VIDEO DEL AUTOR (GRANDE) -->
+        <VideoView
+            android:id="@+id/video_autor"
+            android:layout_width="match_parent"
+            android:layout_height="380dp"
+            android:layout_marginBottom="24dp"
+            android:background="@drawable/video_rounded_bg" />
+
+        <!-- DESCRIPCIÓN DEL AUTOR -->
+        <TextView
+            android:id="@+id/tv_autor_descripcion"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Aquí va la descripción del autor..."
+            android:textColor="@android:color/white"
+            android:textSize="18sp"
+            android:lineSpacingExtra="6dp"
+            android:layout_marginBottom="40dp" />
+
+    </LinearLayout>
+
+</ScrollView>

@@ -5,6 +5,32 @@
     <color name="purple_700">#FF3700B3</color>
     <color name="teal_200">#FF03DAC5</color>
     <color name="teal_700">#FF018786</color>
-    <color name="black">#FF000000</color>
-    <color name="white">#FFFFFFFF</color>
+    <color name="gray_light">#DDDDDD</color>
+
+    <!-- Paleta general -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <!-- PLANETAS -->
+    <color name="quiz_planetas_primary">#3DA5F5</color>
+    <color name="quiz_planetas_dark">#1B2B44</color>
+
+    <!-- AUTORES -->
+    <color name="quiz_autores_primary">#E8C468</color>
+    <color name="quiz_autores_dark">#4B3718</color>
+
+    <!-- MIXTO -->
+    <color name="quiz_mixto_primary">#C56BFF</color>
+    <color name="quiz_mixto_dark">#2E1A47</color>
+
+    <!-- Colores para botones -->
+    <color name="quiz_correcto">#4CAF50</color>
+    <color name="quiz_incorrecto">#F44336</color>
+
+    <color name="colorQuizPlanetas">#2196F3</color>
+    <color name="colorQuizAutores">#9C27B0</color>
+    <color name="colorQuizMixto">#FF9800</color>
+
+
+
 </resources>

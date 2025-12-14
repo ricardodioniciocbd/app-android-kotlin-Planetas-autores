@@ -2,13 +2,13 @@ package com.example.myapplication.planetas
 
 import android.net.Uri
 import android.os.Bundle
-import android.widget.ImageView
 import android.widget.TextView
 import android.widget.VideoView
 import androidx.appcompat.app.AppCompatActivity
 import com.example.myapplication.R
 
 class PlanetaActivity : AppCompatActivity() {
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_planeta)
@@ -18,44 +18,114 @@ class PlanetaActivity : AppCompatActivity() {
         val titulo = findViewById<TextView>(R.id.tv_nombre)
         val descripcion = findViewById<TextView>(R.id.tv_descripcion)
         val videoView = findViewById<VideoView>(R.id.vv_planeta)
-        val imageView = findViewById<ImageView>(R.id.iv_planeta)
 
         titulo.text = nombre
 
-        // Mostrar VIDEO si existe
+        // Mapea nombre → raw ID del video
         val rawId = when (nombre.lowercase()) {
-            "venus" -> R.raw.venus
-            "urano" -> R.raw.urano
-            "neptuno" -> R.raw.neptuno
+            "mercurio" -> R.raw.mercurio_info
+            "venus" -> R.raw.venus_info
+            "tierra" -> R.raw.tierra_info
+            "marte" -> R.raw.marte_info
+            "jupiter" -> R.raw.jupiter_info
+            "saturno" -> R.raw.saturno_info
+            "urano" -> R.raw.urano_info
+            "neptuno" -> R.raw.neptuno_info
+            "sol" -> R.raw.sol_info
             else -> null
         }
 
+        // 🎥 Iniciar video sin audio
         if (rawId != null) {
             val uri = Uri.parse("android.resource://$packageName/$rawId")
             videoView.setVideoURI(uri)
-            videoView.setOnPreparedListener { it.isLooping = true }
-            videoView.start()
-            videoView.visibility = VideoView.VISIBLE
-        } else {
-            // Si no hay video, muestra imagen de respaldo
-            val imgRes = when (nombre.lowercase()) {
-                "sol" -> R.drawable.sol // asegúrate de tener esta imagen en drawable
-                "tierra" -> R.drawable.ss // ejemplo
-                "marte" -> R.drawable.space_background
-                else -> R.drawable.ic_launcher_background
+            videoView.setOnPreparedListener {
+                it.isLooping = true
+                it.setVolume(0f, 0f) // 🔇 Mudo siempre
+                videoView.start()
             }
-            imageView.setImageResource(imgRes)
-            imageView.visibility = ImageView.VISIBLE
         }
 
-        // Descripciones
+        // 📘 Descripción
         descripcion.text = when (nombre.lowercase()) {
-            "venus" -> "Venus es el segundo planeta del sistema solar, muy caluroso."
-            "urano" -> "Urano es un gigante helado con una inclinación muy particular."
-            "neptuno" -> "Neptuno es el planeta más lejano, de color azul intenso."
-            "sol" -> "El Sol es una estrella que provee luz y calor."
-            "tierra" -> "La Tierra es el único planeta con vida conocida."
-            "marte" -> "Marte es el planeta rojo, posible destino de exploración humana."
+            "mercurio" -> """
+                Mercurio es el planeta más cercano al Sol y el más pequeño del Sistema Solar.
+                Es un planeta rocoso con una superficie llena de cráteres y una atmósfera muy delgada. 
+                Su temperatura varía entre -173°C y 427°C.
+
+                Apariencia: Rocosa y gris con cráteres.
+                Características: Muy denso y con núcleo de hierro grande.
+                Interés: Fascinante por su proximidad al Sol y geología única.
+            """.trimIndent()
+
+            "venus" -> """
+                Venus es el planeta más caliente del Sistema Solar, con una temperatura de 462°C.
+                Su atmósfera densa provoca un efecto invernadero extremo.
+
+                Apariencia: Superficie rocosa oculta por nubes densas.
+                Características: Geología activa con volcanes.
+                Interés: Clave para entender la evolución de la Tierra.
+            """.trimIndent()
+
+            "tierra" -> """
+                La Tierra es el único planeta conocido que alberga vida.
+                Su atmósfera contiene oxígeno y el 71% está cubierto por agua.
+
+                Apariencia: Azul y verde con nubes blancas.
+                Características: Placas tectónicas y campo magnético.
+                Interés: Nuestro hogar, vital para la vida.
+            """.trimIndent()
+
+            "marte" -> """
+                Marte es un planeta rocoso con atmósfera delgada y temperatura promedio de -67°C.
+
+                Apariencia: Superficie roja con cráteres y montañas.
+                Características: Volcanes gigantes como Olympus Mons.
+                Interés: Principal candidato para exploración humana.
+            """.trimIndent()
+
+            "jupiter" -> """
+                Júpiter es el planeta más grande del Sistema Solar.
+                Compuesto de hidrógeno y helio.
+
+                Apariencia: Bandas de nubes y la Gran Mancha Roja.
+                Características: Campo magnético enorme y muchas lunas.
+                Interés: Fundamental para comprender gigantes gaseosos.
+            """.trimIndent()
+
+            "saturno" -> """
+                Saturno es famoso por su sistema de anillos.
+                Es un gigante gaseoso con baja densidad.
+
+                Apariencia: Anillos brillantes y bandas suaves.
+                Características: Vientos y tormentas intensas.
+                Interés: Importante para el estudio de formación planetaria.
+            """.trimIndent()
+
+            "urano" -> """
+                Urano es un gigante helado con inclinación extrema.
+
+                Apariencia: Azul verdoso.
+                Características: Gira acostado, tiene anillos tenues.
+                Interés: Misterioso por su inclinación y estructura.
+            """.trimIndent()
+
+            "neptuno" -> """
+                Neptuno es el planeta más lejano.
+                Gigante de hielo con vientos de más de 2000 km/h.
+
+                Apariencia: Azul intenso.
+                Características: Tormentas y vientos extremos.
+                Interés: Clave para estudiar límites del sistema solar.
+            """.trimIndent()
+
+            "sol" -> """
+                El Sol es una estrella que produce toda la energía que hace posible la vida.
+
+                Capas: Núcleo, zona radiativa, zona convectiva, fotosfera, cromosfera y corona.
+                Interés: Fuente total de luz, calor y vida.
+            """.trimIndent()
+
             else -> "Descripción no disponible."
         }
     }

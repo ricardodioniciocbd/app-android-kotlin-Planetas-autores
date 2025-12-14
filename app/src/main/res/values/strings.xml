@@ -2,4 +2,13 @@
     <string name="app_name">My Application</string>
     <string name="sistema_solar_desc">Imagen artística del sistema solar</string>
     <string name="universo">Imagen del universo</string>
+
+    <string name="titulo_inicio">Explora el Sistema Solar</string>
+    <string name="planeta_sol">Sol</string>
+    <string name="planeta_tierra">Tierra</string>
+    <string name="planeta_marte">Marte</string>
+    <string name="planeta_venus">Venus</string>
+    <string name="planeta_urano">Urano</string>
+    <string name="planeta_mercurio">Mercurio</string>
+    <string name="planeta_neptuno">Neptuno</string>
 </resources>

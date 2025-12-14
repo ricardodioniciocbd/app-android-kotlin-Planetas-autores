@@ -64,4 +64,22 @@
         app:iconPadding="8dp"
         android:backgroundTint="#673AB7" />
 
+    <!-- BOTÓN QUIZ -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btn_quiz"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Modo Quiz"
+        android:textColor="#FFFFFF"
+        android:textSize="18sp"
+        android:layout_marginBottom="16dp"
+        android:layout_marginTop="8dp"
+        app:cornerRadius="16dp"
+        app:icon="@android:drawable/ic_menu_help"
+        app:iconTint="@android:color/white"
+        app:iconPadding="8dp"
+        android:backgroundTint="#03A9F4" />
+
+
+
 </LinearLayout>
