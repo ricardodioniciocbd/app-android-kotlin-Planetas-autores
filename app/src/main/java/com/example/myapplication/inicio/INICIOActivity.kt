@@ -49,6 +49,8 @@ class INICIOActivity : AppCompatActivity() {
         configurarPlaneta("Urano", R.id.video_urano, R.raw.urano)
         configurarPlaneta("Neptuno", R.id.video_neptuno, R.raw.neptuno)
         configurarPlaneta("Mercurio", R.id.video_mercurio, R.raw.mercurio)
+        configurarPlaneta("Jupiter", R.id.video_jupiter, R.raw.jupiter)
+
     }
 
     private fun configurarPlaneta(nombre: String, viewId: Int, rawRes: Int) {

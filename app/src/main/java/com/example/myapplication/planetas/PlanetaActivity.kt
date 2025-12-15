@@ -27,8 +27,8 @@ class PlanetaActivity : AppCompatActivity() {
             "venus" -> R.raw.venus_info
             "tierra" -> R.raw.tierra_info
             "marte" -> R.raw.marte_info
-            "jupiter" -> R.raw.jupiter_info
-            "saturno" -> R.raw.saturno_info
+            "jupiter" -> R.raw.jupiter_info//
+            "saturno" -> R.raw.saturno_info //
             "urano" -> R.raw.urano_info
             "neptuno" -> R.raw.neptuno_info
             "sol" -> R.raw.sol_info
@@ -85,12 +85,10 @@ class PlanetaActivity : AppCompatActivity() {
             """.trimIndent()
 
             "jupiter" -> """
-                Júpiter es el planeta más grande del Sistema Solar.
-                Compuesto de hidrógeno y helio.
-
-                Apariencia: Bandas de nubes y la Gran Mancha Roja.
-                Características: Campo magnético enorme y muchas lunas.
-                Interés: Fundamental para comprender gigantes gaseosos.
+               
+                Apariencia: Júpiter tiene una atmósfera gaseosa y una Gran Mancha Roja, un tormenta gigante.
+                Características: Júpiter tiene una geología muy activa, con tormentas y vientos muy fuertes.
+                Interés: Júpiter es un planeta importante para estudiar la formación del Sistema Solar y la posibilidad de vida en otros planetas
             """.trimIndent()
 
             "saturno" -> """

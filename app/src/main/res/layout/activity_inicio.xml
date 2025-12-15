@@ -268,7 +268,44 @@
             </androidx.cardview.widget.CardView>
         </LinearLayout>
 
+        <!-- JÚPITER -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_margin="6dp"
+            android:orientation="vertical"
+            android:gravity="center"
+            app:layout_columnWeight="1"
+            app:layout_rowWeight="1">
+
+            <TextView
+                android:text="Júpiter"
+                android:textColor="#FFFFFF"
+                android:textSize="14sp"
+                android:gravity="center"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="140dp"
+                android:layout_height="120dp"
+                android:layout_marginTop="4dp"
+                app:cardCornerRadius="18dp"
+                app:cardElevation="4dp"
+                app:cardBackgroundColor="@android:color/black">
+
+                <VideoView
+                    android:id="@+id/video_jupiter"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent" />
+            </androidx.cardview.widget.CardView>
+        </LinearLayout>
+
+
     </androidx.gridlayout.widget.GridLayout>
+
+
+
 
     <!-- VIDEO EXPANDIDO PARA PREVISUALIZACIÓN -->
     <!-- PREVIEW CON EXOPLAYER -->
